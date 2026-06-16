@@ -20,7 +20,10 @@ inboundCall:
         defaultEngine:
           voice: Jill
   initialGreeting:
-    tts: Hello, this is the initial greeting. kjhjh]
+    prompt: PromptSystem.processing
+    alternateSequences:
+      en-us:
+        prompt: PromptSystem.processing
   settingsActionDefaults:
     playAudioOnSilence:
       timeout:
